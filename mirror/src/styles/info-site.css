@@ -1,0 +1,163 @@
+.info-site{--ink:#263e36;--muted:#64756c;--green:#245c45;min-height:100%;background:#f6f5ef;color:var(--ink);font:15px/1.75 'Microsoft JhengHei','PingFang TC',sans-serif;overflow-wrap:anywhere}.info-site a{color:var(--green);text-decoration:none}.info-site a:hover{text-decoration:underline}.info-site a:focus-visible,.info-site button:focus-visible,.info-site input:focus-visible,.info-site select:focus-visible,.info-site summary:focus-visible{outline:3px solid #ca9a35;outline-offset:3px}.info-header{max-width:1160px;margin:auto;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #dedfd3}.info-brand{font-size:26px;letter-spacing:2px;font-weight:800;white-space:nowrap}.info-brand span{font-size:17px;letter-spacing:0;margin-left:2px}.info-header nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.info-header nav a[aria-current=page]{font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}.info-site .info-play{display:inline-block;padding:10px 23px;border-radius:5px;background:var(--green);color:white;font-weight:700}.info-site main{max-width:1104px;margin:auto;padding:0 28px}.info-eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;color:#7b6841}.info-actions{display:flex;gap:24px;align-items:center;margin-top:28px;flex-wrap:wrap}.info-section{padding:50px 0;border-bottom:1px solid #dedfd3;scroll-margin-top:16px}.info-section h2{font-size:27px;margin:8px 0 25px}.info-guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.info-guide-grid article>span{color:#a48443;font-size:23px}.info-guide-grid h3{font-size:17px;margin:12px 0}.info-guide-grid p,.info-note{color:var(--muted);font-size:13px}.info-site details{margin:22px 0;padding:14px 18px;border:1px solid #d9decf;border-radius:6px;background:#fff}.info-site summary{cursor:pointer;font-weight:700}.info-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.info-tabs a{padding:8px 18px;border:1px solid #d5dbce;border-radius:5px}.info-tabs a[aria-current]{background:var(--green);color:#fff}.info-tabs small{opacity:.7}.info-search{display:block;font-size:13px}.info-search input{display:block;margin-top:6px;padding:12px 14px;width:100%;border:1px solid #c5cebe;border-radius:5px;background:white;font:inherit}.info-database{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;margin-top:20px;align-items:start}.info-results{max-height:520px;overflow:auto;border:1px solid #d5dbce;border-radius:5px;background:white}.info-results a{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid #edf0e7}.info-results a[aria-current]{background:#e2ebda}.info-results small{font-size:10px;color:var(--muted);align-self:center}.info-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;font-size:12px}.info-site button{padding:7px 12px;border:1px solid #c5cebe;border-radius:4px;cursor:pointer;background:#fff;font:inherit}.info-site button:disabled{opacity:.4;cursor:default}.info-detail{min-width:0;max-height:700px;overflow:auto;padding:26px;border:1px solid #d5dbce;background:#fff;border-radius:7px}.info-detail h3{font-size:25px;margin:4px 0 20px}.info-detail h4{font-size:15px;margin:22px 0 10px}.info-detail ul{padding-left:20px;list-style:disc}.info-detail li{margin-bottom:7px}.info-detail a{text-decoration:underline}.info-description{white-space:pre-line}.info-site select{padding:4px 12px;border:1px solid #c5cebe;background:#fff;border-radius:4px}.info-site footer{text-align:center;padding:35px 20px;color:var(--muted);font-size:12px}.info-event { max-width: 1100px; margin: 12px auto 0; padding: 8px 14px; font-size: 14px; font-weight: 600; }
+@media(max-width:760px){.info-header{padding:16px 20px;align-items:flex-start;flex-direction:column}.info-header nav{gap:16px;font-size:13px}.info-site main{padding:0 20px}.info-guide-grid{grid-template-columns:1fr 1fr;gap:20px}.info-database{grid-template-columns:1fr;gap:20px}.info-results{max-height:240px}.info-detail{max-height:none;padding:20px}.info-tabs a{padding:8px 12px}.info-section{padding:35px 0}}
+.info-group{display:flex;align-items:center;gap:12px;margin:16px 0;font-size:14px}.info-group select{max-width:100%;min-width:150px}.info-table-scroll{overflow-x:auto;max-width:100%}.info-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}.info-table caption{text-align:left;font-weight:700;padding:12px 0}.info-table th,.info-table td{padding:12px;border-bottom:1px solid #d9decf;vertical-align:top}.info-table th{background:#edf0e7;white-space:nowrap}.info-calculator{margin:24px 0;padding:20px;background:#e9eedf;border:1px solid #d3dac8;border-radius:7px}.info-calculator h3{margin:0}.info-calculator p{font-size:13px;color:var(--muted)}.info-calculator-fields{display:flex;flex-wrap:wrap;gap:18px;align-items:end}.info-calculator-fields label{font-size:13px;flex:1;min-width:140px}.info-calculator-fields input{display:block;box-sizing:border-box;width:100%;padding:10px;border:1px solid #c5cebe;border-radius:4px;background:#fff;font:inherit;margin-top:6px}.info-calculator output{font-size:23px;font-weight:700;padding:4px 12px}.info-faqs summary small{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-bottom:5px}.info-faqs details{scroll-margin-top:20px}.info-faqs p{margin-bottom:4px}.info-terms{margin:0 0 4px}.info-terms>div{padding:4px 0;border-bottom:1px solid #e3e7dc}.info-terms dt{font-weight:700;display:inline}.info-terms dt::after{content:'：'}.info-terms dd{display:inline;margin:0}.info-site input[type=search]{box-sizing:border-box}.info-site .info-table-scroll td{min-width:60px}@media(max-width:460px){.info-group{align-items:flex-start;flex-direction:column;gap:5px}.info-group select{width:100%}.info-table td,.info-table th{padding:10px 8px}.info-calculator{padding:16px}.info-calculator-fields{gap:12px}.info-calculator-fields label{flex-basis:100%}}
+.info-detail .info-table{min-width:720px}
+.info-support>p{max-width:760px;margin:18px 0}.info-support .info-play{margin-top:8px}
+.info-update{padding:20px 24px;border:1px solid #d5dbce;border-radius:7px;background:#fff;margin:20px 0}.info-update h3{margin:8px 0 16px;font-size:20px}.info-update ul{padding-left:20px;list-style:disc}.info-update li{margin:10px 0}
+
+.info-update summary .info-eyebrow{display:block;margin-bottom:5px}.info-update-title{font-size:18px}.info-update-history>.info-update{margin:12px 0}.info-update-history>.info-update:last-child{margin-bottom:0}
+
+/* 停權公告：角色名稱多欄排列 */
+.info-ban-list { columns: 4 10rem; column-gap: 1.5rem; list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.info-ban-list li { break-inside: avoid; padding: 0.15rem 0; }
+.info-ban-group h3 { font-size: 18px; margin: 24px 0 0; }
+.info-pagination button{padding:7px 9px}.info-pagination span{white-space:nowrap}.info-pagination input{width:3.2em;padding:5px 4px;border:1px solid #c5cebe;border-radius:4px;text-align:center;font:inherit}
+
+/* 衣櫥時裝（隱藏頁，2026-10-29） */
+.wardrobe-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.wardrobe-tools input { flex: 1 1 200px; padding: 6px 8px; }
+.wardrobe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.wardrobe-card { margin: 0; padding: 8px; border-radius: 8px; background: rgba(255, 255, 255, 0.7); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+.wardrobe-pics { display: flex; justify-content: space-around; align-items: center; height: 110px; overflow: hidden; }
+.wardrobe-pics img { max-height: 100px; image-rendering: pixelated; }
+.wardrobe-sprite { display: block; background-repeat: no-repeat; image-rendering: pixelated; transform: scale(2); }
+.wardrobe-card figcaption { display: grid; gap: 2px; margin-top: 4px; }
+.wardrobe-card small { color: #777; }
+.wardrobe-anim { color: #b5551a; font-weight: bold; }
+.wardrobe-more { text-align: center; margin-top: 12px; }
+
+
+/* 官網夜間模式（2026-11-01）：html[data-info-night]，和遊戲的 html.night 分開 */
+.info-night-toggle { white-space: nowrap; }
+[data-info-night] .info-site { --ink: #dce4df; --muted: #9eaca5; --green: #3f9a6c; background: #15191e; color-scheme: dark; }
+[data-info-night] .info-site a:not(.info-play) { color: #7fcca2; }
+[data-info-night] .info-site .info-tabs a[aria-current] { color: #fff; }
+[data-info-night] .info-header, [data-info-night] 
+[data-info-night] .info-eyebrow { color: #c8ad75; }
+[data-info-night] 
+[data-info-night] .info-site details, [data-info-night] .info-results, [data-info-night] .info-detail, [data-info-night] .info-update,
+[data-info-night] .info-site button, [data-info-night] .info-site select, [data-info-night] .info-search input, [data-info-night] .info-calculator-fields input,
+[data-info-night] .info-pagination input { background: #1d2228; color: var(--ink); border-color: #343c46; }
+[data-info-night] .info-tabs a { border-color: #343c46; }
+[data-info-night] .info-results a { border-color: #262c34; }
+[data-info-night] .info-results a[aria-current] { background: #23362c; }
+[data-info-night] .info-table th { background: #222830; }
+[data-info-night] .info-table th, [data-info-night] .info-table td { border-color: #2c333c; }
+[data-info-night] .info-calculator { background: #1c2228; border-color: #2f3a33; }
+[data-info-night] .wardrobe-card { background: rgba(255, 255, 255, 0.06); }
+[data-info-night] .wardrobe-card small { color: #9aa; }
+
+/* 官網夜間：資料頁裡沿用遊戲元件（xp-window、表格、按鈕…）的部分，套用和遊戲夜間模式相同的配色（由 src/index.css 的 html.night 規則對應過來） */
+[data-info-night] .info-site {
+  color-scheme: dark;
+  --ground-1: #24361c;
+  --ground-2: #1c2b16;
+  --ground-3: #2b4022;
+  --face: #1e222b;
+  --face-2: #252a35;
+  --face-dark: #2c3240;
+  --edge-light: #3a4152;
+  --edge-mid: #444d63;
+  --edge-dark: #586381;
+  --win-border: #4a5570;
+  --text: #dde2ec;
+  --text-dim: #98a0b3;
+  --title-1: #343c50;
+  --title-2: #2b3244;
+  --title-3: #232937;
+  --title-text: #d6def2;
+  --head-1: #2c3343;
+  --head-2: #262c3a;
+  --select: #6f8fe0;
+  --select-soft: #2f3d63;
+  --btn-1: #3a4256;
+  --btn-2: #30374a;
+  --btn-3: #282e3e;
+  --btn-border: #56617d;
+  --danger: #ff6b5e;
+  --accent: #f0a040;
+  --tab-on: #3d5596;
+  --highlight: #4a4020;
+  --ink-name: #c9d6ff;
+  --ink-green: #7fd27f;
+  --ink-blue: #8fa8ff;
+  --ink-purple: #e08ae0;
+  --ink-buff: #8fd88f;
+  --ink-song: #c39bf0;
+  --ink-gold: #f0b050;
+}
+[data-info-night] .info-site .xp-hint-btn {background: var(--btn-2); color: var(--text); }
+[data-info-night] .info-site .arena-incoming {background: #4a4020; color: var(--text); }
+[data-info-night] .info-site .xp-window {box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06) inset, 2px 3px 10px rgba(0, 0, 0, 0.6); }
+[data-info-night] .info-site .xp-title, [data-info-night] .info-site .xp-group > .legend {background: linear-gradient(180deg, var(--title-1) 0%, var(--title-2) 55%, var(--title-3) 100%);
+  border-bottom: 1px solid var(--edge-mid); }
+[data-info-night] .info-site .xp-title > span[aria-hidden]:first-child {color: #8fa4dc; }
+[data-info-night] .info-site .xp-btn, [data-info-night] .info-site .xp-menu-item {color: var(--text);
+  border: 1px solid var(--btn-border);
+  background: linear-gradient(180deg, var(--btn-1) 0%, var(--btn-2) 60%, var(--btn-3) 100%);
+  box-shadow: none;
+  text-shadow: none; }
+[data-info-night] .info-site .xp-btn:hover:not(:disabled), [data-info-night] .info-site .xp-menu-item:hover {background: linear-gradient(180deg, #4a5470, #3b4459); }
+[data-info-night] .info-site .xp-btn:active:not(:disabled), [data-info-night] .info-site .xp-btn[aria-pressed="true"], [data-info-night] .info-site .xp-btn.primary, [data-info-night] .info-site .xp-menu-item[aria-pressed="true"] {color: #eef2ff;
+  border-color: #6f8fe0;
+  background: linear-gradient(180deg, #3d5596, #2f4478); }
+[data-info-night] .info-site .xp-btn.primary:hover:not(:disabled) {background: linear-gradient(180deg, #4b66b0, #3a528c); }
+[data-info-night] .info-site .xp-btn:disabled {color: #6c7385; border-color: #3c4356; background: #262b36; }
+[data-info-night] .info-site .xp-input, [data-info-night] .info-site input.xp-input, [data-info-night] .info-site textarea.xp-input, [data-info-night] .info-site select.xp-input {color: var(--text);
+  background: #151821;
+  border: 1px solid var(--edge-mid); }
+[data-info-night] .info-site .xp-group {background: var(--face); box-shadow: none; }
+[data-info-night] .info-site .xp-table th {border-right-color: #353c4d; }
+[data-info-night] .info-site .xp-table td {border-bottom-color: #2c3240; }
+[data-info-night] .info-site .xp-table tr[aria-selected="true"] td {color: #e8edff; }
+[data-info-night] .info-site .bar.gze {background: #12151c; border: 1px solid #3a4152; }
+[data-info-night] .info-site .title-tag {color: #f0b84a; }
+
+/* 頭飾製作清單（2026-11-07） */
+.info-craft-town h3 { font-size: 20px; margin: 32px 0 10px; scroll-margin-top: 16px; }
+.info-craft-town h3 small { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.info-craft-table td { vertical-align: middle; }
+.info-craft-out { min-width: 160px; }
+.info-craft-out img { vertical-align: middle; }
+.info-craft-mats { list-style: none; padding: 0; margin: 0; }
+.info-craft-mats li { margin: 2px 0; }
+.info-craft-tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 3px; background: #efe4c8; color: #6b5528; white-space: nowrap; }
+.info-craft-from { font-size: 12px; color: var(--muted); min-width: 140px; }
+[data-info-night] .info-craft-tag { background: #3a3220; color: #e2c98a; }
+/* 技能配點模擬器（2026-11-11，InfoSkillPlanner.tsx） */
+.info-planner-credit { margin: 0 0 22px; padding: 12px 16px; border-left: 4px solid #ca9a35; background: #fbf6e8; font-size: 14px; }
+.info-planner-controls { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; }
+.info-planner-field { display: flex; flex-direction: column; font-size: 13px; gap: 4px; }
+.info-planner-field input { width: 6em; padding: 5px 8px; border: 1px solid #c5cebe; border-radius: 4px; font: inherit; background: #fff; }
+.info-planner-field select { font: inherit; padding: 5px 10px; }
+.info-planner-field small { color: var(--muted); font-size: 11px; }
+.info-planner-points { display: flex; flex-direction: column; font-size: 14px; }
+.info-planner-points b { font-size: 22px; }
+.info-planner-points small { color: var(--muted); font-size: 12px; }
+.info-planner-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0; }
+.info-planner-message { font-size: 13px; color: #8a4b1f; }
+.info-planner-body { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 26px; align-items: start; }
+.info-planner-group h3 { font-size: 17px; margin: 18px 0 8px; }
+.info-planner-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d5dbce; border-radius: 5px; }
+.info-planner-table td { padding: 7px 10px; border-bottom: 1px solid #edf0e7; vertical-align: middle; }
+.info-planner-name small { display: block; font-size: 11px; color: var(--muted); line-height: 1.5; }
+.info-planner-note { color: #a0522d !important; }
+.info-planner-tag { display: inline-block; margin-left: 6px; font-size: 11px; padding: 0 6px; border-radius: 3px; background: #efe4c8; color: #6b5528; white-space: nowrap; }
+.info-planner-lv { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.info-planner-buttons { white-space: nowrap; text-align: right; }
+.info-site .info-planner-buttons button { padding: 2px 9px; margin-left: 3px; }
+.info-planner-table tr.is-max .info-planner-lv b { color: var(--green); }
+.info-planner-table tr.is-blocked { opacity: .55; }
+.info-planner-order { position: sticky; top: 12px; padding: 14px 18px; border: 1px solid #d5dbce; border-radius: 6px; background: #fff; max-height: 80vh; overflow: auto; }
+.info-planner-order h3 { font-size: 16px; margin: 0 0 8px; }
+.info-planner-order ol { padding-left: 22px; margin: 0; font-size: 13px; }
+[data-info-night] .info-planner-credit { background: #2a261b; }
+[data-info-night] .info-planner-table, [data-info-night] .info-planner-order, [data-info-night] .info-planner-field input { background: #1d2329; border-color: #34403a; color: var(--ink); }
+[data-info-night] .info-planner-table td { border-color: #2a332e; }
+[data-info-night] .info-planner-tag { background: #3a3220; color: #e2c98a; }
+[data-info-night] .info-planner-message { color: #e2a66b; }
+@media (max-width: 760px) { .info-planner-body { grid-template-columns: 1fr; } .info-planner-order { position: static; max-height: none; } .info-planner-table td { padding: 6px 5px; } .info-site .info-planner-buttons button { padding: 2px 7px; margin-left: 2px; } .info-planner-name { font-size: 14px; } }
+
+/* 資料庫道具頁的大圖（GameIcon SiteItemImage）：置中，道具大圖較小、卡片插圖較大；沒有圖時元件不顯示 */
+.info-item-art { display: block; margin: 0 auto 8px; max-width: 100%; max-height: 112px; }
+.info-item-art.card { max-height: 200px; }
